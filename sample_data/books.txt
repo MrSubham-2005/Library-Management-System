@@ -1,0 +1,12 @@
+ISBN,Title,Author,Genre,Status
+
+9780134685991,Effective Java,Joshua Bloch,Programming,Available
+9780132350884,Clean Code,Robert C. Martin,Programming,Available
+9781491950357,Learning Python,Mark Lutz,Programming,Available
+9780262033848,Introduction to Algorithms,Thomas H. Cormen,Computer Science,Available
+9780596009205,Head First Java,Kathy Sierra,Programming,Available
+9780321356680,Java Concurrency in Practice,Brian Goetz,Programming,Available
+9781617294945,Spring in Action,Craig Walls,Programming,Available
+9780134494166,Core Java Volume I,Cay S. Horstmann,Programming,Available
+9781492078005,Java Cookbook,Ian Darwin,Programming,Available
+9789355423485,Data Structures in Java,Narasimha Karumanchi,Computer Science,Available
